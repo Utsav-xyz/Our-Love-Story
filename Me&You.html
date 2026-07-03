@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our One Year ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Poppins,sans-serif;
+}
+
+body{
+
+background:linear-gradient(180deg,#350000,#5e0000,#8b0000,#b3003c);
+overflow-x:hidden;
+color:white;
+
+}
+
+/* Floating Hearts */
+
+.hearts{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:-1;
+
+}
+
+.heart{
+
+position:absolute;
+font-size:25px;
+animation:float 12s linear infinite;
+opacity:.7;
+
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(110vh) rotate(0deg);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-20vh) rotate(360deg);
+opacity:0;
+}
+
+}
+
+/* Navbar */
+
+nav{
+
+position:fixed;
+width:100%;
+padding:20px;
+display:flex;
+justify-content:center;
+backdrop-filter:blur(8px);
+background:rgba(0,0,0,.25);
+z-index:999;
+
+}
+
+nav a{
+
+color:white;
+text-decoration:none;
+margin:0 18px;
+font-weight:600;
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:pink;
+
+}
+
+/* Hero */
+
+.hero{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+
+}
+
+.hero h1{
+
+font-family:Great Vibes;
+font-size:85px;
+color:#ffd4d4;
+
+}
+
+.hero h2{
+
+margin-top:15px;
+font-size:34px;
+
+}
+
+.hero p{
+
+margin-top:25px;
+max-width:700px;
+font-size:18px;
+line-height:34px;
+
+}
+
+.button{
+
+margin-top:40px;
+padding:18px 45px;
+background:#ff0044;
+border:none;
+border-radius:50px;
+font-size:18px;
+color:white;
+cursor:pointer;
+transition:.4s;
+
+}
+
+.button:hover{
+
+background:#ff4d79;
+transform:scale(1.08);
+
+}
+
+/* Sections */
+
+section{
+
+padding:90px 10%;
+
+}
+
+.title{
+
+font-size:55px;
+text-align:center;
+margin-bottom:50px;
+font-family:Great Vibes;
+
+}
+
+/* Love Card */
+
+.card{
+
+background:rgba(255,255,255,.12);
+padding:35px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+box-shadow:0 0 20px rgba(255,255,255,.15);
+
+}
+
+/* Scroll Down */
+
+.scroll{
+
+margin-top:70px;
+font-size:35px;
+animation:updown 1.3s infinite;
+
+}
+
+@keyframes updown{
+
+0%{transform:translateY(0);}
+50%{transform:translateY(15px);}
+100%{transform:translateY(0);}
+
+}
+
+/* ===========================
+PHOTO GALLERY
+=========================== */
+
+.gallery{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+
+}
+
+.photo{
+
+background:rgba(255,255,255,.12);
+padding:15px;
+border-radius:25px;
+backdrop-filter:blur(10px);
+transition:.5s;
+cursor:pointer;
+
+}
+
+.photo:hover{
+
+transform:translateY(-10px) scale(1.03);
+
+box-shadow:0 0 30px rgba(255,170,170,.5);
+
+}
+
+.photo img{
+
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:18px;
+
+}
+
+.photo h3{
+
+margin-top:15px;
+text-align:center;
+
+}
+
+.photo p{
+
+margin-top:10px;
+text-align:center;
+font-size:15px;
+line-height:25px;
+
+}
+
+/* Lightbox */
+
+.lightbox{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.9);
+
+display:none;
+
+justify-content:center;
+align-items:center;
+
+z-index:9999;
+
+}
+
+.lightbox img{
+
+max-width:90%;
+max-height:90vh;
+
+width:auto;
+height:auto;
+
+object-fit:contain;
+
+border-radius:20px;
+
+box-shadow:0 0 30px rgba(255,255,255,0.5);
+
+}
+
+.close{
+
+position:absolute;
+
+top:30px;
+right:40px;
+
+font-size:45px;
+
+cursor:pointer;
+
+color:white;
+
+}
+
+/* ===========================
+LOVE LETTER
+=========================== */
+
+.letter{
+max-width:900px;
+margin:auto;
+background:rgba(255,255,255,.12);
+padding:45px;
+border-radius:25px;
+backdrop-filter:blur(10px);
+box-shadow:0 0 20px rgba(255,255,255,.15);
+line-height:2;
+font-size:18px;
+}
+
+.letter h2{
+font-family:'Great Vibes',cursive;
+font-size:55px;
+text-align:center;
+margin-bottom:30px;
+color:#ffd4d4;
+}
+
+.signature{
+margin-top:40px;
+text-align:right;
+font-family:'Great Vibes',cursive;
+font-size:40px;
+color:#ffd4d4;
+}
+
+/* ===========================
+TIMER
+=========================== */
+
+.timer{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:25px;
+margin-top:50px;
+}
+
+.time-box{
+background:rgba(255,255,255,.12);
+padding:35px;
+border-radius:20px;
+text-align:center;
+transition:.4s;
+}
+
+.time-box:hover{
+transform:translateY(-10px);
+}
+
+.time-box h1{
+font-size:45px;
+color:#ffd4d4;
+}
+
+.time-box p{
+margin-top:10px;
+font-size:18px;
+}
+
+/* ===========================
+LOVE CARDS
+=========================== */
+
+.love-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.reason{
+background:rgba(255,255,255,.12);
+padding:30px;
+border-radius:20px;
+text-align:center;
+transition:.5s;
+}
+
+.reason:hover{
+transform:scale(1.05);
+}
+
+.reason h2{
+font-size:45px;
+}
+
+.reason h3{
+margin:15px 0;
+}
+
+/* ===============================
+ROSE PETALS
+=============================== */
+
+.petals{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:-2;
+overflow:hidden;
+}
+
+.petal{
+position:absolute;
+font-size:24px;
+animation:fall linear infinite;
+opacity:.8;
+}
+
+@keyframes fall{
+
+0%{
+transform:translateY(-10vh) rotate(0deg);
+opacity:0;
+}
+
+10%{
+opacity:1;
+}
+
+100%{
+transform:translateY(110vh) rotate(360deg);
+opacity:0;
+}
+
+}
+
+/* ===============================
+MUSIC BUTTON
+=============================== */
+
+.music{
+
+position:fixed;
+bottom:30px;
+right:30px;
+
+background:#ff3366;
+
+padding:16px 22px;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-size:18px;
+
+box-shadow:0 0 20px rgba(255,255,255,.3);
+
+z-index:999;
+
+transition:.3s;
+
+}
+
+.music:hover{
+
+transform:scale(1.1);
+
+}
+
+/* ===============================
+QUOTE
+=============================== */
+
+.quote{
+
+text-align:center;
+
+font-size:32px;
+
+font-family:'Great Vibes',cursive;
+
+padding:80px 20px;
+
+color:#ffd6d6;
+
+line-height:1.8;
+
+}
+
+/* ===============================
+FOOTER
+=============================== */
+
+footer{
+
+padding:60px 20px;
+
+text-align:center;
+
+background:rgba(0,0,0,.25);
+
+margin-top:80px;
+
+}
+
+footer h1{
+
+font-family:'Great Vibes',cursive;
+
+font-size:50px;
+
+margin-bottom:20px;
+
+}
+
+footer p{
+
+font-size:18px;
+
+line-height:2;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<nav>
+
+<a href="#story">Our Story</a>
+
+<a href="#letter">Letter</a>
+
+<a href="#gallery">Gallery</a>
+
+<a href="#timer">365 Days</a>
+
+<a href="#love">Forever</a>
+
+</nav>
+
+<div class="hero">
+
+<!-- EDIT HERE -->
+
+<h1>Happy One Year ❤️</h1>
+
+<!-- EDIT HERE -->
+
+<h2>Utsav ❤️ Aadrika</h2>
+
+<!-- EDIT HERE -->
+
+<p>
+
+One year ago our journey started.
+
+Today, every smile, every hug, every memory reminds me that the best decision of my life was choosing you.
+
+This is just a small gift for the person who became my everything.
+
+This is for you sweeta. 
+
+</p>
+
+<a href="#story">
+
+<button class="button">
+
+Begin Our Story ❤️
+
+</button>
+
+</a>
+
+<div class="scroll">
+
+↓
+
+</div>
+
+</div>
+
+<section id="story">
+
+<h1 class="title">
+
+Our Story ❤️
+
+</h1>
+
+<div class="card">
+
+<!-- EDIT HERE -->
+
+<p style="font-size:19px;line-height:38px;">
+
+We initially met as junior-senior and later turned into bestfriends. 
+
+You found in me your favourite senior and I found in you a girl bestfriend with whom I could share anything.
+
+Gradualy the feelings intensified, liking turned into love, attraction became stronger and your presence brought smiles.
+
+A funny confession (credits to me) turned our lives forever.
+
+Since then it had been a rollercoaster ride. 
+
+From late night video calls to days without talking, from hugs and kisses to forced distance, many things changed. 
+
+But our love remained constant. 
+
+We held on to each other as we promise to do till eternity. 
+
+Still can't imagine how soon we completed an year together.
+
+Theres decades more to stay together, love each other and bring happiness in our lives.
+
+I promise to stay with you in your lows and highs, in failures and success, in joy or sadness and spend my entire life with you.
+
+I love you Aadrika Sharma Khakholiya ❤️🧿🧿
+
+
+</p>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h1 class="title">
+
+Our Beautiful Memories ❤️
+
+</h1>
+
+<div class="gallery">
+
+<!-- PHOTO 1 -->
+
+<div class="photo">
+
+<!-- CHANGE PHOTO -->
+
+<img src="images/IMG_20250825_174655_247.jpg"
+onclick="openImage(this.src)">
+
+<h3>Our First Picture ❤️</h3>
+
+<p>
+
+The day everything became beautiful.
+
+</p>
+
+</div>
+
+<!-- PHOTO 2 -->
+
+<div class="photo">
+
+<img src="images/IMG-20251005-WA0023.jpg"
+onclick="openImage(this.src)">
+
+<h3>My Favourite Smile ❤️</h3>
+
+<p>
+
+Every smile of yours is my peace.
+
+</p>
+
+</div>
+
+<!-- PHOTO 3 -->
+
+<div class="photo">
+
+<img src="images/IMG_20260503_143247.jpg"
+onclick="openImage(this.src)">
+
+<h3>Perfect Together ❤️</h3>
+
+<p>
+
+Home is wherever you are.
+
+</p>
+
+</div>
+
+<!-- PHOTO 4 -->
+
+<div class="photo">
+
+<img src="images/IMG_20251005_170732.jpg"
+onclick="openImage(this.src)">
+
+<h3>Forever Begins ❤️</h3>
+
+<p>
+
+365 days...
+
+Infinite memories.
+
+</p>
+
+</div>
+
+<!-- PHOTO 5 -->
+
+<div class="photo">
+
+<img src="images/IMG_20260503_145116.jpg"
+onclick="openImage(this.src)">
+
+<h3>Best Adventure ❤️</h3>
+
+<p>
+
+Every journey with you is special.
+
+</p>
+
+</div>
+
+<!-- PHOTO 6 -->
+
+<div class="photo">
+
+<img src="images/IMG-20251220-WA0029.jpg"
+onclick="openImage(this.src)">
+
+<h3>Always My Favurite❤️</h3>
+
+<p>
+
+I still fall for you every day.
+
+</p>
+
+</div>
+
+<!-- PHOTO 7 -->
+
+<div class="photo">
+
+<img src="images/photo7.jpg"
+onclick="openImage(this.src)">
+
+<h3>Moments of Togetherness❤️</h3>
+
+<p>
+
+Every moment with you is special.
+
+</p>
+
+</div>
+
+<!-- PHOTO 8 -->
+
+<div class="photo">
+
+<img src="images/photo8.jpg"
+onclick="openImage(this.src)">
+
+<h3>Mine Forever❤️</h3>
+
+<p>
+
+Your presence feels like heaven.
+
+</p>
+
+</div> 
+
+<!-- PHOTO 9 -->
+
+<div class="photo">
+
+<img src="images/photo9.jpg"
+onclick="openImage(this.src)">
+
+<h3>❤️</h3>
+
+<p>
+
+More of our togetherness.
+
+</p>
+
+</div>
+
+<!-- PHOTO 10 -->
+
+<div class="photo">
+
+<img src="images/photo10.jpg"
+onclick="openImage(this.src)">
+
+<h3>❤️</h3>
+
+<p>
+
+More of our togetherness.
+
+</p>
+
+</div>
+
+<!-- PHOTO 11 -->
+
+<div class="photo">
+
+<img src="images/photo11.jpg"
+onclick="openImage(this.src)">
+
+<h3>❤️</h3>
+
+<p>
+
+More of our togetherness.
+
+</p>
+
+</div>
+
+<!-- PHOTO 12 -->
+
+<div class="photo">
+
+<img src="images/photo12.jpg"
+onclick="openImage(this.src)">
+
+<h3>❤️</h3>
+
+<p>
+
+More of our togetherness.
+
+</p>
+
+</div>
+
+<!-- PHOTO 13 -->
+
+<div class="photo">
+
+<img src="images/photo13.jpg"
+onclick="openImage(this.src)">
+
+<h3>❤️</h3>
+
+<p>
+
+More of our togetherness.
+
+</p>
+
+</div>
+
+<!-- PHOTO 14 -->
+
+<div class="photo">
+
+<img src="images/photo14.jpg"
+onclick="openImage(this.src)">
+
+<h3>❤️</h3>
+
+<p>
+
+More of our togetherness.
+
+</p>
+
+</div>
+
+<!-- PHOTO 15 -->
+
+<div class="photo">
+
+<img src="images/photo15.jpg"
+onclick="openImage(this.src)">
+
+<h3>❤️</h3>
+
+<p>
+
+More of our togetherness.
+
+</p>
+
+</div>
+
+<!-- PHOTO 16 -->
+
+<div class="photo">
+
+<img src="images/photo16.jpg"
+onclick="openImage(this.src)">
+
+<h3>❤️</h3>
+
+<p>
+
+More of our togetherness.
+
+</p>
+
+</div>
+
+<!-- PHOTO 17 -->
+
+<div class="photo">
+
+<img src="images/photo17.jpg"
+onclick="openImage(this.src)">
+
+<h3>❤️</h3>
+
+<p>
+
+More of our togetherness.
+
+</p>
+
+</div>
+
+<!-- PHOTO 18 -->
+
+<div class="photo">
+
+<img src="images/photo18.jpg"
+onclick="openImage(this.src)">
+
+<h3>❤️</h3>
+
+<p>
+
+More of our togetherness.
+
+</p>
+
+</div>
+
+<!-- PHOTO 19 -->
+
+<div class="photo">
+
+<img src="images/photo19.jpg"
+onclick="openImage(this.src)">
+
+<h3>❤️</h3>
+
+<p>
+
+More of our togetherness.
+
+</p>
+
+</div>
+
+<!-- PHOTO 20 -->
+
+<div class="photo">
+
+<img src="images/photo20.jpg"
+onclick="openImage(this.src)">
+
+<h3>❤️</h3>
+
+<p>
+
+More of our togetherness.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+
+<span class="close"
+
+onclick="closeImage()">
+
+×
+
+</span>
+
+<img id="lightbox-img">
+
+</div>
+
+<!-- LOVE LETTER -->
+
+<section id="letter">
+
+<h1 class="title">A Letter To You ❤️</h1>
+
+<div class="letter">
+
+<h2>Dear Rasmalai,</h2>
+
+<!-- EDIT THIS LETTER -->
+
+<p>
+
+365 days.
+
+365 beautiful memories.
+
+365 reasons to smile.
+
+And yet it's hard to believe that two kids with completely different life paths are now each others life.
+
+Thank you for loving me.
+
+Thank you for holding on to me in the toughest times. 
+
+I can't thank bhagwanji enough for sending me in my life. 
+
+Each day in the past one year has brought out new reasons for me to love you.
+
+My love for you has just grown over time and exceeded the limits of this universe.
+
+Each moment of my life since your presence has been happier than before.
+
+You bring me joy.
+
+You are the reason why the child in me feels safe.
+
+You are much more than I could ever ask from God. 
+
+This long wait and distance makes my love for you stronger.
+
+All this wait will indeed turn into a huge and sweet wedding. 
+
+Happy One Year future wifeyy. 
+
+Here's to forever.
+
+</p>
+
+<div class="signature">
+
+Yours Laddu ❤️
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TIMER -->
+
+<section id="timer">
+
+<h1 class="title">
+
+We've Been Together ❤️
+
+</h1>
+
+<div class="timer">
+
+<div class="time-box">
+
+<h1 id="days">0</h1>
+
+<p>Days</p>
+
+</div>
+
+<div class="time-box">
+
+<h1 id="hours">0</h1>
+
+<p>Hours</p>
+
+</div>
+
+<div class="time-box">
+
+<h1 id="minutes">0</h1>
+
+<p>Minutes</p>
+
+</div>
+
+<div class="time-box">
+
+<h1 id="seconds">0</h1>
+
+<p>Seconds</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- REASONS -->
+
+<section id="love">
+
+<h1 class="title">
+
+Reasons Why I Love You ❤️
+
+</h1>
+
+<div class="love-grid">
+
+<div class="reason">
+
+<h2>🥰</h2>
+
+<h3>You're so beautiful</h3>
+
+<p>
+
+Even the angels of the heavens are envious of you.
+
+</p>
+
+</div>
+
+
+<div class="reason">
+
+<h2>😊</h2>
+
+<h3>Your Smile</h3>
+
+<p>
+
+It brightens even my darkest days.
+
+</p>
+
+</div>
+
+<div class="reason">
+
+<h2>❤️</h2>
+
+<h3>Your Kind Heart</h3>
+
+<p>
+
+You take care of me like no one else.
+
+</p>
+
+</div>
+
+<div class="reason">
+
+<h2>😂</h2>
+
+<h3>Your Goofiness</h3>
+
+<p>
+
+You make me smile even on most ordinary moments.
+
+</p>
+
+</div>
+
+<div class="reason">
+
+<h2>🏠</h2>
+
+<h3>You're My Home</h3>
+
+<p>
+
+Your presence makes me feel safer.
+
+</p>
+
+</div>
+
+<div class="reason">
+
+<h2>🌍</h2>
+
+<h3>Everything</h3>
+
+<p>
+
+You are my entire world.
+
+</p>
+
+</div>
+
+<div class="reason">
+
+<h2> 🤤</h2>
+
+<h3>You are so hot</h3>
+
+<p>
+
+You are sexier than any other creature to ever exist.
+
+</p>
+
+</div>
+
+<div class="reason">
+
+<h2>∞</h2>
+
+<h3>Forever</h3>
+
+<p>
+
+I'd choose you over and over again.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- Rose Petals -->
+
+<div class="petals" id="petals"></div>
+
+<!-- Music -->
+
+<div class="music" onclick="toggleMusic()">
+
+🎵 Music
+
+</div>
+
+<audio id="music" loop>
+
+<!-- CHANGE THIS -->
+
+<source src="unti.mp3" type="audio/mpeg">
+
+</audio>
+
+<!-- Romantic Quote -->
+
+<section>
+
+<div class="quote">
+
+❝
+
+I still choose you.
+
+And I'll keep choosing you.
+
+Over and over,
+
+without pause,
+
+without doubt,
+
+in every lifetime.
+
+❞
+
+</div>
+
+</section>
+
+<!-- Ending -->
+
+<footer>
+
+<!-- EDIT HERE -->
+
+<h1>
+
+Forever & Always ❤️
+
+</h1>
+
+<p>
+
+Happy One Year, My Love.
+
+Thank you for making the last 365 days
+
+the happiest chapter of my life.
+
+No matter where life takes us,
+
+I promise to stand beside you,
+
+laugh with you,
+
+grow with you,
+
+and love you
+
+more than yesterday,
+
+but less than tomorrow.
+
+❤️
+
+</p>
+
+<br>
+
+<h2>
+
+Utsav ❤️ Aadrika
+
+</h2>
+
+<br>
+
+<p>
+
+07 August 2025 — Forever ♾️
+
+</p>
+
+</footer>
+
+<script>
+
+/* Floating Hearts */
+
+const hearts=document.getElementById("hearts");
+
+setInterval(()=>{
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML=["❤️","💕","💖","💗","🌹"][Math.floor(Math.random()*5)];
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(20+Math.random()*30)+"px";
+
+heart.style.animationDuration=(8+Math.random()*8)+"s";
+
+hearts.appendChild(heart);
+
+setTimeout(()=>{
+
+heart.remove();
+
+},15000);
+
+},250);
+
+/* LIGHTBOX */
+
+const lightbox=document.getElementById("lightbox");
+
+const lightboxImg=document.getElementById("lightbox-img");
+
+function openImage(src){
+
+lightbox.style.display="flex";
+
+lightboxImg.src=src;
+
+}
+
+function closeImage(){
+
+lightbox.style.display="none";
+
+}
+
+lightbox.addEventListener("click",function(e){
+
+if(e.target==lightbox){
+
+closeImage();
+
+}
+
+});
+
+/* RELATIONSHIP TIMER */
+
+/* CHANGE THIS DATE */
+
+const startDate = new Date("2025-08-07T20:00:00");
+
+function updateTimer(){
+
+const now = new Date();
+
+const diff = now - startDate;
+
+const days = Math.floor(diff/(1000*60*60*24));
+
+const hours = Math.floor(diff/(1000*60*60));
+
+const minutes = Math.floor(diff/(1000*60));
+
+const seconds = Math.floor(diff/1000);
+
+document.getElementById("days").innerHTML = days;
+document.getElementById("hours").innerHTML = hours;
+document.getElementById("minutes").innerHTML = minutes;
+document.getElementById("seconds").innerHTML = seconds;
+
+}
+
+setInterval(updateTimer,1000);
+
+updateTimer();
+
+/* ===========================
+ROSE PETALS
+=========================== */
+
+const petals=document.getElementById("petals");
+
+setInterval(()=>{
+
+const petal=document.createElement("div");
+
+petal.className="petal";
+
+petal.innerHTML="🌹";
+
+petal.style.left=Math.random()*100+"vw";
+
+petal.style.animationDuration=(6+Math.random()*6)+"s";
+
+petal.style.fontSize=(20+Math.random()*20)+"px";
+
+petals.appendChild(petal);
+
+setTimeout(()=>{
+
+petal.remove();
+
+},12000);
+
+},400);
+
+/* ===========================
+MUSIC
+=========================== */
+
+const music=document.getElementById("music");
+
+let playing=false;
+
+function toggleMusic(){
+
+if(!playing){
+
+music.play();
+
+playing=true;
+
+}else{
+
+music.pause();
+
+playing=false;
+
+}
+
+}
+
+/* ===========================
+LOVE QUOTES
+=========================== */
+
+const quotes=[
+
+"Every love story is beautiful, but ours is my favourite. ❤️",
+
+"You are my today, tomorrow and forever.",
+
+"Home is wherever you are.",
+
+"I found my forever in you.",
+
+"365 days down... a lifetime to go.",
+
+"All this wait will turn into a huge and sweet wedding.",
+
+"I love you more every single day."
+
+];
+
+const quote=document.querySelector(".quote");
+
+let index=0;
+
+setInterval(()=>{
+
+index++;
+
+if(index>=quotes.length) index=0;
+
+quote.innerHTML="❝<br>"+quotes[index]+"<br>❞";
+
+},5000);
+
+/* ===========================
+WELCOME MESSAGE
+=========================== */
+
+window.onload=function(){
+
+setTimeout(()=>{
+
+alert("❤️ Happy One Year My Love ❤️\n\nWelcome to our little world. Click to play music.");
+
+},800);
+
+};
+
+</script>
+
+</body>
+</html>
